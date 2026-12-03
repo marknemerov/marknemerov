@@ -1,4 +1,4 @@
-<h1 align="center">💻 AI Red Team Engineer </h1>
+<h1 align="center">💻 Future Research engineer </h1>
 
 ###
 
@@ -8,7 +8,6 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=pytorch" height="45" alt="pytorch logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tensorflow" height="45" alt="tensorflow logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=linux" height="45" alt="linux logo"  />
   <img width="12" />
@@ -23,7 +22,6 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=vscode" height="45" alt="vs code logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="45" alt="kubernetes logo"  />
 </div>
 
 <img width="11" />
